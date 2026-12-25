@@ -1,13 +1,27 @@
 {
-  "latest": "1.3.0",
-  "releases": [
-    {
-      "version": "1.3.0",
-      "date": "2026-12-25",
-      "download_url": "https://github.com/Diqere1/mrxlegitreleases/releases/download/v1.3.0/version.dll",
-      "sha256": "2aca8d39526a5111563b5f3ad98f00480713b6a2cfead6e232d9ae89786648eb",
-      "size": 2071552,
-      "changelog": []
-    }
-  ]
+    "latest":  "1.3.1",
+    "releases":  [
+                     {
+                         "version":  "1.3.1",
+                         "date":  "2026-12-26",
+                         "download_url":  "https://github.com/Diqere1/mrxlegitreleases/releases/download/v1.3.1/version.dll",
+                         "sha256":  "26a37766cc58b7c95f17855297e78824ffbf23fd7d9344452951cc8665a54e0f",
+                         "size":  2071552,
+                         "changelog":  [
+                                           "Улучшена совместимость с клиентами с расширенной структурой памяти",
+                                           "Исправлен поиск Camera, Controls, Binds, коллизий и тюнинга в памяти",
+                                           "Добавлено автоматическое определение GameClient, Controls и Camera при рендере"
+                                       ]
+                     },
+                     {
+                         "version":  "1.3.0",
+                         "date":  "2026-12-25",
+                         "download_url":  "https://github.com/Diqere1/mrxlegitreleases/releases/download/v1.3.0/version.dll",
+                         "sha256":  "2aca8d39526a5111563b5f3ad98f00480713b6a2cfead6e232d9ae89786648eb",
+                         "size":  2071552,
+                         "changelog":  [
+
+                                       ]
+                     }
+                 ]
 }
