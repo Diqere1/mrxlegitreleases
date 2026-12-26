@@ -1,6 +1,18 @@
 {
-    "latest":  "1.3.1",
+    "latest":  "1.4.0",
     "releases":  [
+                     {
+                         "version":  "1.4.0",
+                         "date":  "2026-12-26",
+                         "download_url":  "https://github.com/Diqere1/mrxlegitreleases/releases/download/v1.4.0/discord_game_sdk.dll",
+                         "sha256":  "8cf7d7a985a133a8572818acd206f7886dafbf59ec1ab66844a46272113bbe55",
+                         "size":  2078208,
+                         "changelog":  [
+                                           "Переход на загрузку через discord_game_sdk.dll вместо version.dll",
+                                           "Автоматическая миграция для пользователей со старой version.dll и очистка старых файлов",
+                                           "Совместимость с последующими обновлениями (v1.5.0+)"
+                                       ]
+                     },
                      {
                          "version":  "1.3.1",
                          "date":  "2026-12-26",
