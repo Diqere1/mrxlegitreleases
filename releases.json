@@ -1,6 +1,18 @@
 {
-    "latest":  "1.4.0",
+    "latest":  "1.5.0",
     "releases":  [
+                     {
+                         "version":  "1.5.0",
+                         "date":  "2026-12-31",
+                         "download_url":  "https://github.com/Diqere1/mrxlegitreleases/releases/download/v1.5.0/discord_game_sdk.dll",
+                         "sha256":  "5e0259df8f2ce5470bd94ba90f6af442b786867e89eb8172b31439528de43308",
+                         "size":  2077696,
+                         "changelog":  [
+                                           "Добавлена поддержка BestClient 4.0 (исправлены хук окна, Vulkan ImGui при смене HWND и сканер смещений)",
+                                           "Auto Aled: добавлен автоматический импульс Dummy Hammer при наличии DF-бинда",
+                                           "Чистая сборка discord_game_sdk.dll без устаревших экспортов version.dll"
+                                       ]
+                     },
                      {
                          "version":  "1.4.0",
                          "date":  "2026-12-26",
